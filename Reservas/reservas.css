@@ -1,0 +1,277 @@
+/* RESET BÁSICO */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Tipografia*/
+
+@font-face {
+    font-family: "logo y titulos";
+    src: url(/tipografia_Logo_y_Titulo/Playfair/static/Playfair_144pt-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Navegacion y Botones";
+    src: url(/Tipografia_Navegacion_y_Botones/static/Montserrat-Regular.ttf);
+}
+
+/* NAVBAR */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    background: white;
+    box-shadow: 0px 0px 2px 3px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.logo-img img{
+    width: 100px;
+    border-radius: 50%;
+    position: relative;
+}
+
+/* MENÚ PRINCIPAL */
+nav ul{
+    font-size: 18px;
+    list-style: none;
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+}
+
+/* LINKS */
+nav ul li a{
+    font-family: "Navegacion y Botones";
+    text-decoration: none;
+    color: black;
+    position: relative;
+    transition: color 0.3s;
+}
+
+/* HOVER TEXTO */
+nav ul li a:hover{
+    color: #c59d5f;
+}
+
+/* LÍNEA ANIMADA */
+nav ul li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: #c59d5f;
+    transition: width 0.30s;
+}
+
+nav ul li a:hover::after{
+    width: 100%;
+}
+
+/* SUBMENU */
+.submenu{
+    font-size: 16px;
+    width: 130px;
+    font-family: "Navegacion y Botones";
+    display: none;
+    position: absolute;
+    padding: 10px 0;
+    border-radius: 8px;
+    gap: 110px;
+    font-size: 700;
+}
+
+/* IMPORTANTE: referencia del submenu */
+nav ul li{
+    position: relative;
+}
+
+/* ITEMS DEL SUBMENU */
+.submenu li{
+    padding: 10px 20px;
+}
+
+/* HOVER SUBMENU */
+.submenu li:hover{
+    background: #f5f5f5;
+}
+
+/* MOSTRAR SUBMENU */
+li:hover .submenu{
+    display: block;
+    top: 100%;
+    left: 0;
+}
+
+/*iconos de la pagina*/
+.icono-reservas img{
+    width: 20px;
+    height: 20px;
+}
+
+.icono-reservas{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.icono-inicio img{
+    width: 20px;
+    height: 20px;
+}
+
+.icono-inicio{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.icono-menu img{
+    width: 20px;
+    height: 20px;
+}
+
+.icono-menu{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.icono-nosotros img{
+    width: 20px;
+    height: 20px;
+}
+
+.icono-nosotros{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.icono-ubicacion img{
+    width: 20px;
+    height: 20px;
+}
+
+.icono-ubicacion{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.icono-contacto img{
+    width: 20px;
+    height: 20px;
+}
+
+.icono-contacto{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.Titulo-reservas{
+    font-family: "logo y titulos";
+    font-size: 40px;
+    position: absolute;
+    justify-content: center;
+    top: 30%;
+}
+
+.Apoyo-titulo{
+    color: #b8962e;
+    font-family: "logo y titulos";
+    font-size: 25px;
+    position: absolute;
+    justify-content: center;
+    top: 38%;
+}
+
+/* CAJA DEL FORMULARIO */
+.form-reservas {
+    background: white;
+    position: absolute;
+    top: 50%;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* FORMULARIO */
+.form-reservas form {
+    display: contents;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* INPUTS */
+.form-reservas input {
+    font-family: "Navegacion y Botones";
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    width: 180px;
+    text-align: center;
+}
+
+/* EFECTO AL HACER CLICK */
+.form-reservas input:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 6px rgba(212, 175, 55, 0.5);
+}
+
+/* BOTÓN */
+.form-reservas button {
+    font-family: "Navegacion y Botones";
+    padding: 12px 20px;
+    background: #d4af37;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER BOTÓN */
+.form-reservas button:hover {
+    background: #b8962e;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE (CELULAR) */
+@media (max-width: 600px) {
+    .form-reservas form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-reservas input,
+    .form-reservas button {
+        width: 100%;
+    }
+}
